@@ -491,7 +491,7 @@ strong {
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) clamp(250px, 23vw, 320px);
-  align-items: start;
+  align-items: stretch;
   gap: clamp(28px, 4vw, 52px);
   margin: 4px 0;
 }
@@ -518,6 +518,9 @@ strong {
 }
 
 .profile-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -527,13 +530,15 @@ strong {
 
 .profile-card__photo {
   position: relative;
-  aspect-ratio: 4 / 4.35;
+  flex: 1 1 auto;
+  min-height: 220px;
   overflow: hidden;
   background: var(--surface2);
 }
 
 .profile-card__links {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   justify-content: center;
   gap: 8px;
@@ -1249,16 +1254,25 @@ html[data-theme="dark"] .profile-card__status::before {
   font: inherit;
   font-size: 0.78rem;
   font-weight: 600;
+  transition: background 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .pub-filter:hover {
-  border-color: var(--border2);
-  color: var(--text);
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  color: var(--accent-ink);
 }
 
 .pub-filter[aria-pressed="true"] {
   background: var(--accent-ink);
   border-color: var(--accent-ink);
+  color: var(--accent-contrast);
+}
+
+.pub-filter[aria-pressed="true"]:hover {
+  background: var(--accent-ink-hover);
+  border-color: var(--accent-ink-hover);
   color: var(--accent-contrast);
 }
 
@@ -1668,6 +1682,7 @@ html[data-theme="dark"] .profile-card__status::before {
 }
 
 .card:hover {
+  background: var(--surface2);
   border-color: var(--accent);
   box-shadow: var(--shadow);
   transform: translateY(var(--lift));
@@ -1870,6 +1885,7 @@ code {
 }
 
 .method-link:hover {
+  background: var(--surface2);
   border-color: var(--accent);
   box-shadow: var(--shadow);
   color: var(--text);
@@ -2153,6 +2169,7 @@ code {
   }
 
   .profile-card {
+    width: 100%;
     max-width: 340px;
     margin-inline: auto;
   }
@@ -2213,12 +2230,21 @@ code {
 @media (max-width: 820px) {
   .hero {
     grid-template-columns: 1fr;
+    align-items: start;
     gap: 28px;
   }
 
   .profile-card {
-    max-width: 320px;
+    width: min(320px, 100%);
+    height: auto;
+    max-width: none;
     margin-inline: auto;
+  }
+
+  .profile-card__photo {
+    flex: none;
+    aspect-ratio: 4 / 4.35;
+    min-height: 0;
   }
 }
 
@@ -2327,7 +2353,8 @@ code {
   }
 
   .profile-card {
-    max-width: 300px;
+    width: min(300px, 100%);
+    max-width: none;
   }
 
   .profile-card__photo {
