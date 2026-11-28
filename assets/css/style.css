@@ -1067,7 +1067,6 @@ html[data-theme="dark"] .profile-card__status::before {
 /* ---------- news ---------- */
 
 .news {
-  max-width: 980px;
   margin: 0;
   padding: 0;
   border-top: 1px solid var(--border);
@@ -1102,7 +1101,6 @@ html[data-theme="dark"] .profile-card__status::before {
 /* ---------- compact paper list on the home page ---------- */
 
 .home-papers {
-  max-width: 1000px;
   margin: 14px 0 18px;
   border-top: 1px solid var(--border);
 }
