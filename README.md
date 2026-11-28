@@ -24,8 +24,8 @@ also works when opened directly from disk.
 **Home · Research · Code & Data · CV**
 
 - **Home** — name, tagline, photo gallery, icon-only contact row, two choice
-  buttons, a four-theme research index, three selected papers with author
-  position and citation counts, news and contact.
+  buttons, a four-theme research index, four selected papers with top-three
+  author position and citation counts, news and contact.
 - **Research** — four illustrated research themes with figure captions, all 19
   journal articles in one filterable table, two manuscripts in preparation, and
   method links into Code & Data.
@@ -47,7 +47,7 @@ because there is no content yet. Add it back when there is.
 
 | Page | Job |
 |---|---|
-| **Home** | Who you are, how to contact you, what you work on, three selected papers, what is new |
+| **Home** | Who you are, how to contact you, what you work on, four selected papers, what is new |
 | **Research** | The full research narrative and the complete publication record |
 | **Code & Data** | Reusable inputs, scripts and post-processing, grouped by method |
 | **CV** | The formal record: education, experience, awards, selected papers |
