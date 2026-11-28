@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talks &amp; Teaching – FU Haijun</title>
+  <meta name="description" content="Talks and teaching on point defects, radiation damage and atomistic simulation.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="site-title" href="index.html">FU Haijun</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="code.html">Code &amp; Data</a></li>
+          <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="content" id="main">
+    <p class="eyebrow">Talks &amp; Teaching</p>
+    <h1>Explaining the assumptions, not just the results.</h1>
+    <p class="lede">I enjoy teaching and talking about simulation — from the physics of point defects to the practical business of setting up a long-timescale run. Good simulation teaching starts with the assumptions: why a time stamp is not a trajectory, why a barrier distribution is not a barrier, and what a convergence test actually tests.</p>
+
+    <div class="section-head">
+      <h2>Talks</h2>
+    </div>
+    <div class="empty">
+      <p><strong>No public talks listed yet.</strong></p>
+      <p>Conference presentations, seminar slides and posters will appear here. Each entry can link to a PDF, a DOI or an external page.</p>
+    </div>
+
+    <div class="section-head">
+      <h2>Teaching</h2>
+    </div>
+    <p>I am happy to prepare tutorials, lecture notes or exercise sets on defect kinetics and atomistic simulation. Topics I can cover include:</p>
+
+    <div class="grid">
+      <div class="card">
+        <p class="kicker">Topic 01</p>
+        <h3>Point defects &amp; diffusion</h3>
+        <p>Vacancies, interstitials and their clusters; migration barriers; the link between atomic jumps and macroscopic diffusion.</p>
+      </div>
+      <div class="card">
+        <p class="kicker">Topic 02</p>
+        <h3>Radiation damage</h3>
+        <p>Collision cascades, Frenkel pairs, recombination and the sink behaviour of grain boundaries.</p>
+      </div>
+      <div class="card">
+        <p class="kicker">Topic 03</p>
+        <h3>MD &amp; accelerated dynamics</h3>
+        <p>What molecular dynamics can and cannot reach; force-bias Monte Carlo, time stamping and kinetic Monte Carlo.</p>
+      </div>
+      <div class="card">
+        <p class="kicker">Topic 04</p>
+        <h3>Python for materials data</h3>
+        <p>Reading simulation output, defect identification, convergence checks and publication-quality figures.</p>
+      </div>
+    </div>
+
+    <div class="empty">
+      <p><strong>Teaching materials will be added here.</strong></p>
+      <p>Lecture notes, tutorial notebooks and exercise sets will be linked from this page once they are ready to share.</p>
+    </div>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer__inner">
+      <p>© 2026 FU Haijun · Last updated November 2026</p>
+      <p><a href="index.html">Home</a> · <a href="research.html">Research</a> · <a href="index.html#contact">Contact</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

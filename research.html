@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research &amp; Publications – FU Haijun</title>
+  <meta name="description" content="Defect kinetics, irradiation damage, accelerated atomistic simulation and 19 peer-reviewed publications in concentrated solid-solution alloys.">
+  <meta name="author" content="Haijun Fu">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="FU Haijun">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Research &amp; Publications – FU Haijun">
+  <meta property="og:description" content="Four research themes and the complete publication record on defects and irradiation damage in concentrated alloys.">
+  <meta property="og:image" content="assets/img/barrier-spectrum.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="site-title" href="index.html">FU Haijun</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html" aria-current="page">Research</a></li>
+          <li><a href="code.html">Code &amp; Data</a></li>
+          <li><a href="cv.html">CV</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+        <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="content" id="main">
+    <p class="eyebrow">Research &amp; Publications</p>
+    <h1>Defects, alloys, and the timescales that matter.</h1>
+    <p class="lede">When a point defect is created in a chemically disordered alloy, what happens to it next? The answer depends on the local chemistry, the temperature and the timescale — and the timescales that matter are often far beyond what conventional molecular dynamics can reach.</p>
+
+    <nav class="page-map" aria-label="On this page">
+      <span class="page-map__label">On this page</span>
+      <a href="#themes">Themes <span class="muted">(4)</span></a>
+      <a href="#publications">Publications <span class="muted">(19)</span></a>
+      <a href="#manuscripts">Manuscripts <span class="muted">(2)</span></a>
+      <a href="#methods">Methods</a>
+    </nav>
+
+    <section id="themes">
+      <div class="section-head">
+        <h2>Four threads through the work</h2>
+      </div>
+      <p class="section-note">Each theme links to the paper that supports it and to the method or code that makes it reproducible. Start with the question, then follow the evidence.</p>
+
+      <div class="research-grid">
+        <article class="research-card" id="defect-kinetics">
+          <div class="research-card__media">
+            <a href="assets/img/barrier-spectrum.png" target="_blank" rel="noopener" aria-label="Open Figure 1 at full size">
+              <img src="assets/img/barrier-spectrum.png" alt="Vacancy migration energies at different atomic sites in a concentrated alloy, and the corresponding distribution." width="900" height="346" loading="lazy" decoding="async">
+              <span class="zoom-hint">Enlarge ↗</span>
+            </a>
+            <p class="research-card__caption"><span>Fig. 1</span> Site-to-site vacancy migration energies in a concentrated alloy, and the resulting barrier distribution.</p>
+          </div>
+          <div class="research-card__body">
+            <p class="research-card__kicker">01 · Defect kinetics</p>
+            <h2>Slow defect processes in concentrated alloys</h2>
+            <p>In a concentrated solid solution, every jump sees a different local chemistry. The result is a rough energy landscape and a hierarchy of timescales: some defects move quickly, others wait. Classical MD can follow the first picoseconds; it cannot follow the waiting. I use time-stamped force-bias Monte Carlo (tfMC) to bridge that gap without abandoning the atomic picture.</p>
+            <p class="related">Paper: <a href="#fu2025">Fu et al., <em>Acta Materialia</em> (2025)</a> · Method: <a href="code.html#tfmc">tfMC</a></p>
+          </div>
+        </article>
+
+        <article class="research-card" id="recombination">
+          <div class="research-card__media">
+            <a href="assets/img/recombination.png" target="_blank" rel="noopener" aria-label="Open Figure 2 at full size">
+              <img src="assets/img/recombination.png" alt="Recombination-radius distributions and temperature trends for Ni, NiFe and NiCoCr." width="900" height="364" loading="lazy" decoding="async">
+              <span class="zoom-hint">Enlarge ↗</span>
+            </a>
+            <p class="research-card__caption"><span>Fig. 2</span> Recombination-radius distributions and interaction energies for Ni, NiFe and NiCoCr.</p>
+          </div>
+          <div class="research-card__body">
+            <p class="research-card__kicker">02 · Recombination</p>
+            <h2>Temperature-dependent recombination</h2>
+            <p>A Frenkel pair does not recombine at a single, fixed distance. I measured recombination-radius distributions for Ni, NiFe and NiCoCr across temperatures, and showed that the interaction strength and the stability of 〈110〉 dumbbells set the temperature dependence. The crossover between alloys helps reconcile experiments that rank their irradiation resistance differently at 300 K and at high temperature.</p>
+            <p class="related">Paper: <a href="#fu2025">Fu et al., <em>Acta Materialia</em> <strong>292</strong> (2025) 121066</a> · Method: <a href="code.html#analysis">Defect analysis</a></p>
+          </div>
+        </article>
+
+        <article class="research-card" id="grain-boundaries">
+          <div class="research-card__media">
+            <a href="assets/img/gb-roughening.jpg" target="_blank" rel="noopener" aria-label="Open Figure 3 at full size">
+              <img src="assets/img/gb-roughening.jpg" alt="Molecular snapshots of a grain boundary under repeated ion impacts, showing roughening and migration." width="900" height="569" loading="lazy" decoding="async">
+              <span class="zoom-hint">Enlarge ↗</span>
+            </a>
+            <p class="research-card__caption"><span>Fig. 3</span> Grain-boundary roughening and migration under repeated ion impacts.</p>
+          </div>
+          <div class="research-card__body">
+            <p class="research-card__kicker">03 · Interfaces</p>
+            <h2>Grain boundaries as defect sinks</h2>
+            <p>Grain boundaries absorb point defects, but their sink strength is usually discussed in terms of misorientation. I quantified sink strength and absorption bias for five boundaries in Ni, NiFe and NiCoCr. Low-angle boundaries can outperform high-angle ones when boundary energy and its stress field dominate; chemical complexity in NiCoCr also enhances vacancy absorption and reduces the interstitial bias.</p>
+            <p class="related">Paper: <a href="#fu2026sink">Fu et al., manuscript (2026)</a> · Method: <a href="code.html#md">MD inputs</a></p>
+          </div>
+        </article>
+
+        <article class="research-card" id="long-term">
+          <div class="research-card__media">
+            <a href="assets/img/okmc.png" target="_blank" rel="noopener" aria-label="Open Figure 4 at full size">
+              <img src="assets/img/okmc.png" alt="Defect cluster-size distributions predicted by OKMC models with different migration-barrier treatments." width="900" height="381" loading="lazy" decoding="async">
+              <span class="zoom-hint">Enlarge ↗</span>
+            </a>
+            <p class="research-card__caption"><span>Fig. 4</span> Cluster-size distributions from OKMC models with different barrier treatments.</p>
+          </div>
+          <div class="research-card__body">
+            <p class="research-card__kicker">04 · Long-term modelling</p>
+            <h2>From atomistic data to long-term accumulation</h2>
+            <p>Atomistic parameters only matter if they change predictions at engineering timescales. I build OKMC models that include mechanism switching and distributions of migration energies, and test how these choices alter defect accumulation and cluster-size distributions relative to single-barrier models.</p>
+            <p class="related">Paper: <a href="#fu2026barrier">Fu et al., manuscript (2026)</a> · Method: <a href="code.html#okmc">OKMC models</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="publications">
+      <div class="section-head">
+        <h2>Peer-reviewed publications</h2>
+      </div>
+
+      <div class="pub-summary" aria-label="Publication summary">
+        <div class="pub-summary__item"><span class="pub-summary__number">19</span><span class="pub-summary__label">journal articles</span></div>
+        <div class="pub-summary__item"><span class="pub-summary__number">1</span><span class="pub-summary__label">first-author</span></div>
+        <div class="pub-summary__item"><span class="pub-summary__number">399</span><span class="pub-summary__label">citations</span></div>
+        <div class="pub-summary__source">Sorted by year, then author position · citations from <a href="https://openalex.org/A5005585501" target="_blank" rel="noopener">OpenAlex <span aria-hidden="true">↗</span></a>, November 2026</div>
+      </div>
+
+      <div class="pub-filters" role="group" aria-label="Filter publications">
+        <button class="pub-filter" type="button" data-filter="all" aria-pressed="true">All <span class="pub-filter__count">19</span></button>
+        <button class="pub-filter" type="button" data-filter="first" aria-pressed="false">First author <span class="pub-filter__count">1</span></button>
+        <button class="pub-filter" type="button" data-filter="co" aria-pressed="false">Co-authored <span class="pub-filter__count">18</span></button>
+      </div>
+      <p class="sr-only" id="pub-status" aria-live="polite">Showing all 19 publications.</p>
+
+      <div class="pub-head" aria-hidden="true">
+        <span>Year</span>
+        <span>Paper</span>
+        <span>Citations</span>
+        <span>Links</span>
+      </div>
+      <div class="pub-list" id="pub-list">
+        <article class="pub-row" id="lu2027" data-author="co">
+          <div class="pub-year">2027</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.jmst.2026.06.012" target="_blank" rel="noopener">Dual role of carbon nonstoichiometry in tuning dislocation behavior in high-entropy transition metal carbide ceramics</a></h3>
+            <p class="pub-authors">W. Lu, S. Huang, <strong>H. Fu</strong>, B. Xu, A. Yang, Q. Chen, S. Zhao.</p>
+            <p class="pub-venue"><em>Journal of Materials Science &amp; Technology</em> 280, 100–109 <span class="pub-role">3rd author</span> <span class="pub-role">In press</span></p>
+          </div>
+          <div class="pub-cites"><strong>0</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.jmst.2026.06.012" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="huang2026" data-author="co">
+          <div class="pub-year">2026</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1038/s41467-026-73093-1" target="_blank" rel="noopener">Realizing irradiation-resistant metallic alloys by immobilizing induced defects</a></h3>
+            <p class="pub-authors">S. Huang, Z. Su, S. Ma, B. Xu, <strong>H. Fu</strong>, X. Xiang, W. Lu, A. Yang, Z. Li, S. L. Dudarev, C. Lu, Z. Wu, S. Zhao.</p>
+            <p class="pub-venue"><em>Nature Communications</em> 17, 6475 <span class="pub-role">5th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>8</strong> cites</div>
+          <div class="pub-links">
+            <a class="badge badge--doi" href="https://doi.org/10.1038/s41467-026-73093-1" target="_blank" rel="noopener">DOI</a>
+            <a class="badge badge--open" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13376215/" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </article>
+
+        <article class="pub-row" id="xiong2026" data-author="co">
+          <div class="pub-year">2026</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1088/1741-4326/ae7985" target="_blank" rel="noopener">Distinct He bubble growth trajectory in multi-principal element alloys</a></h3>
+            <p class="pub-authors">Y. Xiong, S. Huang, J. Zhang, S. Ma, B. Xu, <strong>H. Fu</strong>, Y. Li, S. Zhao.</p>
+            <p class="pub-venue"><em>Nuclear Fusion</em> 66, 076037 <span class="pub-role">6th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>3</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1088/1741-4326/ae7985" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="xu2026" data-author="co">
+          <div class="pub-year">2026</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.actamat.2026.122431" target="_blank" rel="noopener">Crossover from sluggish to accelerated diffusion in multi-principal element alloys induced by lattice distortion</a></h3>
+            <p class="pub-authors">B. Xu, S. Huang, W. Lu, Z. Chen, A. Yang, <strong>H. Fu</strong>, Q. Chen, K. Li, S. Zhao.</p>
+            <p class="pub-venue"><em>Acta Materialia</em> 316, 122431 <span class="pub-role">6th author</span> <a class="pub-theme" href="#defect-kinetics">Theme: Defect kinetics</a></p>
+          </div>
+          <div class="pub-cites"><strong>2</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.actamat.2026.122431" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row is-first" id="fu2025" data-author="first">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.actamat.2025.121066" target="_blank" rel="noopener">Temperature-dependent defect recombination mechanism in concentrated alloys from accelerated dynamics simulations</a></h3>
+            <p class="pub-authors"><strong>H. Fu</strong>, S. Huang, B. Xu, J. Zhang, S. Ma, Y. Xiong, W. Lu, X. Xiang, S. Zhao.</p>
+            <p class="pub-venue"><em>Acta Materialia</em> 292, 121066 <span class="pub-role pub-role--first">First author</span> <a class="pub-theme" href="#recombination">Theme: Recombination</a></p>
+          </div>
+          <div class="pub-cites"><strong>5</strong> cites</div>
+          <div class="pub-links">
+            <a class="badge badge--doi" href="https://doi.org/10.1016/j.actamat.2025.121066" target="_blank" rel="noopener">DOI</a>
+            <a class="badge badge--bib" href="assets/files/fu2025.bib" download>BibTeX</a>
+          </div>
+        </article>
+
+        <article class="pub-row" id="lu2025" data-author="co">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1038/s41524-025-01551-3" target="_blank" rel="noopener">The coupling of carbon non-stoichiometry and short-range order in governing mechanical properties of high-entropy ceramics</a></h3>
+            <p class="pub-authors">W. Lu, J. Xu, S. Huang, X. Xiang, <strong>H. Fu</strong>, X. Gu, B. Xu, A. Yang, Z. Wu, S. Zhao.</p>
+            <p class="pub-venue"><em>npj Computational Materials</em> 11, 64 <span class="pub-role">5th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>16</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1038/s41524-025-01551-3" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="huang2025" data-author="co">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.actamat.2025.120892" target="_blank" rel="noopener">Strengthening or softening: On the impact of off-stoichiometry on the mechanical properties of ZrC</a></h3>
+            <p class="pub-authors">S. Huang, F. Dai, X. Xiang, W. Lu, <strong>H. Fu</strong>, Z. Wu, S. Zhao.</p>
+            <p class="pub-venue"><em>Acta Materialia</em> 289, 120892 <span class="pub-role">5th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>10</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.actamat.2025.120892" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="zhang2025" data-author="co">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.scriptamat.2025.117003" target="_blank" rel="noopener">Strengthening grain boundaries in high-entropy intermetallics through the incorporation of metalloid and nonmetal interstitials</a></h3>
+            <p class="pub-authors">J. Zhang, Y. Xiong, B. Xu, S. Ma, S. Huang, X. Xiang, <strong>H. Fu</strong>, J.-J. Kai, S. Zhao.</p>
+            <p class="pub-venue"><em>Scripta Materialia</em> 271, 117003 <span class="pub-role">7th author</span> <a class="pub-theme" href="#grain-boundaries">Theme: Interfaces</a></p>
+          </div>
+          <div class="pub-cites"><strong>1</strong> cite</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.scriptamat.2025.117003" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="gu2025" data-author="co">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.actamat.2025.121310" target="_blank" rel="noopener">A robust criterion for designing superhard high-entropy transition metal diborides</a></h3>
+            <p class="pub-authors">X. Gu, Y. Shan, W. Lu, H. Pan, S. Huang, X. Xiang, <strong>H. Fu</strong>, K. Zhang, S. Zhao.</p>
+            <p class="pub-venue"><em>Acta Materialia</em> 296, 121310 <span class="pub-role">7th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>9</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.actamat.2025.121310" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="xiang2025" data-author="co">
+          <div class="pub-year">2025</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1002/anie.202502937" target="_blank" rel="noopener">High-Throughput DFT-Assisted Design of Electrode for Efficient High-Temperature Electrochemical Dehydrogenation</a></h3>
+            <p class="pub-authors">X. Xiang, Z. Ma, J. Zhang, Y. Li, Y. Ye, W. Lu, M. Zhou, S. Huang, <strong>H. Fu</strong>, B. H. Yu, S. Zhao, Z. Lin, Y. Chen.</p>
+            <p class="pub-venue"><em>Angewandte Chemie International Edition</em> 64, e202502937 <span class="pub-role">9th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>9</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1002/anie.202502937" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="huang2024c" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.jmrt.2024.11.249" target="_blank" rel="noopener">Radiation response of multicomponent L12 γ′ precipitates strengthened high entropy alloys: The role of γ/γ′ interface</a></h3>
+            <p class="pub-authors">S. Huang, <strong>H. Fu</strong>, Y. Xiong, W. Lu, S. Ma, X. Xiang, J.-J. Kai, S. Zhao.</p>
+            <p class="pub-venue"><em>Journal of Materials Research and Technology</em> 33, 9289–9296 <span class="pub-role">2nd author</span> <a class="pub-theme" href="#grain-boundaries">Theme: Interfaces</a></p>
+          </div>
+          <div class="pub-cites"><strong>4</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.jmrt.2024.11.249" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="huang2024b" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.pmatsci.2024.101250" target="_blank" rel="noopener">Irradiation performance of high entropy ceramics: A comprehensive comparison with conventional ceramics and high entropy alloys</a></h3>
+            <p class="pub-authors">S. Huang, J. Zhang, <strong>H. Fu</strong>, Y. Xiong, S. Ma, X. Xiang, B. Xu, W. Lu, Y. Zhang, W. J. Weber, S. Zhao.</p>
+            <p class="pub-venue"><em>Progress in Materials Science</em> 143, 101250 <span class="pub-role">3rd author</span></p>
+          </div>
+          <div class="pub-cites"><strong>107</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.pmatsci.2024.101250" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="huang2024" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.jmrt.2024.06.016" target="_blank" rel="noopener">Enhancing the irradiation resistance of L12 intermetallics by incorporating multiple principal elements through computational modeling</a></h3>
+            <p class="pub-authors">S. Huang, Y. Xiong, S. Ma, J. Zhang, <strong>H. Fu</strong>, B. Xu, J.-J. Kai, S. Zhao.</p>
+            <p class="pub-venue"><em>Journal of Materials Research and Technology</em> 30, 9274–9284 <span class="pub-role">5th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>12</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.jmrt.2024.06.016" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="xiong2024" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1007/s11837-024-06717-w" target="_blank" rel="noopener">A Review of Cluster Dynamics in Studying Radiation Damage: Dominant Factors and Practical Implications</a></h3>
+            <p class="pub-authors">Y. Xiong, S. Huang, J. Zhang, S. Ma, B. Xu, <strong>H. Fu</strong>, X. Xiang, W. Lu, S. Zhao.</p>
+            <p class="pub-venue"><em>JOM</em> 76, 5785–5802 <span class="pub-role">6th author</span> <a class="pub-theme" href="#long-term">Theme: Long-term modelling</a></p>
+          </div>
+          <div class="pub-cites"><strong>16</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1007/s11837-024-06717-w" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="xiong2024b" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.jnucmat.2024.155144" target="_blank" rel="noopener">Interactions between irradiation-induced defects and dislocations in concentrated solid solution alloys</a></h3>
+            <p class="pub-authors">Y. Xiong, S. Ma, J. Zhang, S. Huang, B. Xu, <strong>H. Fu</strong>, X. Xiang, W. Lu, S. Zhao.</p>
+            <p class="pub-venue"><em>Journal of Nuclear Materials</em> 597, 155144 <span class="pub-role">6th author</span> <a class="pub-theme" href="#defect-kinetics">Theme: Defect kinetics</a></p>
+          </div>
+          <div class="pub-cites"><strong>14</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.jnucmat.2024.155144" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="zhang2024" data-author="co">
+          <div class="pub-year">2024</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1038/s41524-024-01351-1" target="_blank" rel="noopener">Local-distortion-informed exceptional multicomponent transition-metal carbides uncovered by machine learning</a></h3>
+            <p class="pub-authors">J. Zhang, H. Liu, Y. Xiong, S. Huang, B. Xu, S. Ma, X. Xiang, <strong>H. Fu</strong>, J.-J. Kai, Z. Wu, S. Zhao.</p>
+            <p class="pub-venue"><em>npj Computational Materials</em> 10, 162 <span class="pub-role">8th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>25</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1038/s41524-024-01351-1" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="xu2023" data-author="co">
+          <div class="pub-year">2023</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1103/physrevmaterials.7.033605" target="_blank" rel="noopener">Influence of short-range order on diffusion in multiprincipal element alloys from long-time atomistic simulations</a></h3>
+            <p class="pub-authors">B. Xu, S. Ma, S. Huang, J. Zhang, Y. Xiong, <strong>H. Fu</strong>, X. Xiang, S. Zhao.</p>
+            <p class="pub-venue"><em>Physical Review Materials</em> 7, 033605 <span class="pub-role">6th author</span> <a class="pub-theme" href="#defect-kinetics">Theme: Defect kinetics</a></p>
+          </div>
+          <div class="pub-cites"><strong>22</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1103/physrevmaterials.7.033605" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="zhang2023" data-author="co">
+          <div class="pub-year">2023</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.cossms.2023.101057" target="_blank" rel="noopener">Rational design of high-entropy ceramics based on machine learning – A critical review</a></h3>
+            <p class="pub-authors">J. Zhang, X. Xiang, B. Xu, S. Huang, Y. Xiong, S. Ma, <strong>H. Fu</strong>, Y. Ma, H. Chen, Z. Wu, S. Zhao.</p>
+            <p class="pub-venue"><em>Current Opinion in Solid State and Materials Science</em> 27, 101057 <span class="pub-role">7th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>60</strong> cites</div>
+          <div class="pub-links"><a class="badge badge--doi" href="https://doi.org/10.1016/j.cossms.2023.101057" target="_blank" rel="noopener">DOI</a></div>
+        </article>
+
+        <article class="pub-row" id="zhang2023b" data-author="co">
+          <div class="pub-year">2023</div>
+          <div class="pub-main">
+            <h3><a href="https://doi.org/10.1016/j.joule.2023.06.003" target="_blank" rel="noopener">Design high-entropy electrocatalyst via interpretable deep graph attention learning</a></h3>
+            <p class="pub-authors">J. Zhang, C. Wang, S. Huang, X. Xiang, Y. Xiong, B. Xu, S. Ma, <strong>H. Fu</strong>, J.-J. Kai, X. Kang, S. Zhao.</p>
+            <p class="pub-venue"><em>Joule</em> 7, 1832–1851 <span class="pub-role">8th author</span></p>
+          </div>
+          <div class="pub-cites"><strong>76</strong> cites</div>
+          <div class="pub-links">
+            <a class="badge badge--doi" href="https://doi.org/10.1016/j.joule.2023.06.003" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="pub-empty" id="pub-empty" hidden>No publications match this filter.</p>
+      <p class="muted">Author lists are shown in full so that each contribution is visible. Citation counts are indicative and were last refreshed from OpenAlex in November 2026; check the publisher’s version for the authoritative record.</p>
+    </section>
+
+    <hr>
+
+    <section id="manuscripts">
+      <div class="section-head">
+        <h2>Manuscripts in preparation</h2>
+      </div>
+      <div class="pub-list">
+        <article class="pub-row is-first" id="fu2026sink" data-author="first">
+          <div class="pub-year">2026</div>
+          <div class="pub-main">
+            <h3>Sink strength of grain boundaries under chemical disorder</h3>
+            <p class="pub-authors"><strong>H. Fu</strong>, S. Huang, W. Lu, S. Zhao.</p>
+            <p class="pub-venue">Manuscript, in preparation <span class="pub-role pub-role--first">First author</span> <a class="pub-theme" href="#grain-boundaries">Theme: Interfaces</a></p>
+          </div>
+          <div class="pub-cites">—</div>
+          <div class="pub-links"><span class="badge badge--manuscript">Manuscript</span></div>
+        </article>
+
+        <article class="pub-row is-first" id="fu2026barrier" data-author="first">
+          <div class="pub-year">2026</div>
+          <div class="pub-main">
+            <h3>Balanced defect mobility and barrier dispersion in concentrated solid-solution alloys</h3>
+            <p class="pub-authors"><strong>H. Fu</strong>, S. Huang, W. Lu, S. Zhao.</p>
+            <p class="pub-venue">Manuscript, in preparation <span class="pub-role pub-role--first">First author</span> <a class="pub-theme" href="#long-term">Theme: Long-term modelling</a></p>
+          </div>
+          <div class="pub-cites">—</div>
+          <div class="pub-links"><span class="badge badge--manuscript">Manuscript</span></div>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+
+    <section id="methods">
+      <div class="section-head">
+        <h2>Methods &amp; tools</h2>
+      </div>
+      <p>Simulation inputs, analysis scripts and post-processing are collected on the <a href="code.html">Code &amp; Data</a> page, organised by method. Jump straight to the relevant repository:</p>
+      <div class="method-grid">
+        <a class="method-link" href="code.html#md"><strong>MD · LAMMPS</strong><small>Cascade and relaxation inputs</small></a>
+        <a class="method-link" href="code.html#tfmc"><strong>tfMC</strong><small>Force bias and time stamping</small></a>
+        <a class="method-link" href="code.html#okmc"><strong>OKMC</strong><small>Long-term accumulation</small></a>
+        <a class="method-link" href="code.html#analysis"><strong>Defect analysis</strong><small>Wigner–Seitz and residence times</small></a>
+        <a class="method-link" href="code.html#figures"><strong>Figures</strong><small>Reproducible plots</small></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer__inner">
+      <p>© 2026 FU Haijun · Last updated November 2026</p>
+      <nav class="page-footer__nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="code.html">Code &amp; Data</a>
+        <a href="cv.html">CV</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
