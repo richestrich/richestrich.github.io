@@ -1,7 +1,6 @@
-# Local audit reports — keep these out of the public website repository
-*审核*报告*.md
-*审核*报告*.pdf
-审核修改建议报告*.md
+# Local audit reports - keep these out of the public website repository
+website-audit-*.md
+website-audit-*.pdf
 
 # OS junk
 .DS_Store

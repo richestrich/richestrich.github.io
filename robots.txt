@@ -3,3 +3,4 @@ Allow: /
 Disallow: /README.md
 Disallow: /.gitignore
 Disallow: /.github/
+Disallow: /preview.ps1
