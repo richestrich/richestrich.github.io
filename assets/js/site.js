@@ -205,6 +205,16 @@
       dots.forEach(function (dot, i) {
         dot.setAttribute("aria-pressed", String(i === index));
       });
+
+      var active = photos[index];
+      if (active) {
+        // currentSrc is already absolute, so the url() resolves against the page
+        // rather than against the stylesheet that consumes the custom property.
+        var src = active.currentSrc || active.src;
+        if (src) {
+          gallery.style.setProperty("--photo-src", 'url("' + src + '")');
+        }
+      }
     }
 
     dots.forEach(function (dot) {
